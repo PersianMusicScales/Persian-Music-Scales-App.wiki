@@ -1,4 +1,4 @@
-### [🏠 Home | خانه](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki)
+### [🏠 Home](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki)
 
 **English**
 
@@ -12,16 +12,18 @@
 - [FAQ](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/EN-FAQ)
 - [Citation & licensing](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/EN-Citation-and-Licensing)
 
-**فارسی**
+<p dir="rtl" align="right" lang="fa"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki">خانه / صفحهٔ اصلی</a></p>
+<p dir="rtl" align="right" lang="fa"><strong>فارسی</strong></p>
+<ul dir="rtl" align="right">
+<li dir="rtl" align="right"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Overview">معرفی برنامه</a></li>
+<li dir="rtl" align="right"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Getting-Started">راهنمای شروع کار</a></li>
+<li dir="rtl" align="right"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Music-Theory">مبانی موسیقی دستگاهی</a></li>
+<li dir="rtl" align="right"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scale-Reference">مرجع گام‌ها و فواصل</a></li>
+<li dir="rtl" align="right"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Audio-Analysis">ضبط و تحلیل صدا</a></li>
+<li dir="rtl" align="right"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scientific-Methodology">روش محاسبهٔ فواصل</a></li>
+<li dir="rtl" align="right"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Technical-Guide">راهنمای فنی</a></li>
+<li dir="rtl" align="right"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-FAQ">پرسش‌های پرتکرار</a></li>
+<li dir="rtl" align="right"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Citation-and-Licensing">حق نشر و شیوهٔ استناد</a></li>
+</ul>
 
-- [معرفی](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Overview)
-- [شروع کار](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Getting-Started)
-- [مبانی موسیقی](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Music-Theory)
-- [مرجع مقیاس‌ها](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scale-Reference)
-- [تحلیل صدا](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Audio-Analysis)
-- [روش‌شناسی](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scientific-Methodology)
-- [راهنمای فنی](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Technical-Guide)
-- [پرسش‌های رایج](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-FAQ)
-- [استناد و مجوز](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Citation-and-Licensing)
-
-[**Open app | اجرای برنامه**](https://persianmusicscales.github.io/Persian-Music-Scales-App/)
+[**Open application**](https://persianmusicscales.github.io/Persian-Music-Scales-App/) · <a href="https://persianmusicscales.github.io/Persian-Music-Scales-App/" dir="rtl">اجرای برنامه</a>

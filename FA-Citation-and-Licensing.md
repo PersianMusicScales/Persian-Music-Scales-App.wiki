@@ -1,42 +1,23 @@
-[صفحهٔ اصلی ویکی](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki) · [English](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/EN-Citation-and-Licensing) | **فارسی** · [اجرای برنامه](https://persianmusicscales.github.io/Persian-Music-Scales-App/)
-
----
-
-# استناد، حقوق مؤلف و مجوز استفاده
-
-**نام پروژه:** مقیاس‌های موسیقی ایرانی (Persian Music Scales)  
-**پدیدآورنده و دارندهٔ حقوق آثار اصلی:** پویا حسینی  
-**مخزن:** [PersianMusicScales/Persian-Music-Scales-App](https://github.com/PersianMusicScales/Persian-Music-Scales-App)  
-**برنامه:** [Persian Music Scales](https://persianmusicscales.github.io/Persian-Music-Scales-App/)
-
-## شیوهٔ استناد
-
-هنگام ارجاع به نرم‌افزار، نمایش دایره‌ای یا مقادیر عددی مقیاس‌ها، نام پروژه و پدیدآورنده را ذکر کنید. فایل [CITATION.cff](https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/CITATION.cff) مرجع اصلی فرادادهٔ استناد است.
-
-یک نمونهٔ عمومی ارجاع، که می‌توان آن را با شیوه‌نامهٔ نشریه هماهنگ کرد:
-
-> Hosseini, P. *Persian Music Scales* [Web application and computational scale dataset]. GitHub repository: https://github.com/PersianMusicScales/Persian-Music-Scales-App
-
-در پژوهش‌های علمی، مدل عددی برنامه را نباید بدون توضیح به‌عنوان تعریف قطعی تمام سنت موسیقی دستگاهی معرفی کرد.
-
-## حقوق انحصاری آثار اصلی
-
-مواد اصلی پروژه تحت [مجوز انحصاری مخزن](https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/LICENSE) منتشر شده‌اند. **عمومی بودن دسترسی به کد در گیت‌هاب** به‌خودی‌خود اجازهٔ کپی، تغییر، فروش یا استفاده از بخش‌های انحصاری در محصول دیگر را ایجاد نمی‌کند.
-
-**حق نشر © ۲۰۲۴–۲۰۲۶ پویا حسینی. کلیهٔ حقوق مربوط به آثار اصلی محفوظ است.**
-
-## کتابخانه‌ها و آثار شخص ثالث
-
-برخی بخش‌ها شرایط مجوز مستقل دارند. برای نمونه، بخشی از کوک‌یاب مرورگری شامل کد دارای مجوز MIT متعلق به Qiu Xiang است و فایل‌های نت‌نویسی نیز انتساب جداگانه دارند. [اطلاعیهٔ شخص ثالث](https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/THIRD_PARTY_NOTICES.md) را در کنار مجوز اصلی بخوانید.
-
-مجوز آزادِ یک جزء شخص ثالث با مجوز انحصاری بخش‌های اصلی لغو نمی‌شود؛ همچنین وجود یک جزء MIT به‌معنای آزاد بودن تمام نرم‌افزار تحت MIT نیست.
-
-## ارجاع علمی به مدل و منابع موسیقی‌شناختی
-
-برای اعداد دقیق سنت، زاویه یا مجموعهٔ صوتی به مدل و مجموعه‌دادهٔ پروژه استناد کنید. برای ادعاهای مربوط به تاریخ دستگاه، ردیف و شیوهٔ اجرا، منابع مستقل موسیقی‌شناسی را نیز در [صفحهٔ منابع](https://persianmusicscales.github.io/Persian-Music-Scales-App/reference/sources.html) بررسی کنید.
-
-## درخواست مجوز و گزارش امنیتی
-
-اطلاعات تماس برای دریافت مجوز در [LICENSE](https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/LICENSE) آمده است. مشکلات امنیتی را از [مسیر گزارش محرمانه](https://github.com/PersianMusicScales/Persian-Music-Scales-App/security/advisories/new) ارسال کنید، نه در صفحهٔ عمومی ویکی.
-
-*این صفحه توضیحی بر اطلاعیه‌های مخزن است و جایگزین متن قانونی مجوزها نیست.*
+<p dir="rtl" align="right" lang="fa"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki">صفحهٔ اصلی ویکی</a> · <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/EN-Citation-and-Licensing"><bdi dir="ltr">English</bdi></a> · <a href="https://persianmusicscales.github.io/Persian-Music-Scales-App/">اجرای برنامه</a></p>
+<hr/>
+<h1 align="right" dir="rtl">استناد، حق نشر و شرایط استفاده</h1>
+<p align="right" dir="rtl"><strong>نام پروژه:</strong> گام‌های موسیقی ایرانی (Persian Music Scales)<br/>
+<strong>پدیدآورنده:</strong> پویا حسینی<br/>
+<strong>مخزن گیت‌هاب:</strong> <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App">Persian Music Scales</a><br/>
+<strong>برنامه:</strong> <a href="https://persianmusicscales.github.io/Persian-Music-Scales-App/">اجرای گام‌های موسیقی ایرانی</a></p>
+<h2 align="right" dir="rtl">استناد به برنامه در مقاله و پژوهش</h2>
+<p align="right" dir="rtl">اگر از خود برنامه، نمایش دایره‌ای گام‌ها یا مقدار فواصل منتشرشده در پژوهش خود استفاده می‌کنید، نام پروژه و پدیدآورنده را ذکر کنید. اطلاعات مرجع برای استناد در فایل <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/CITATION.cff">مشخصات استناد</a> آمده است.</p>
+<p align="right" dir="rtl"><strong>نمونهٔ استناد:</strong></p>
+<blockquote align="left" dir="ltr">
+<p align="right" dir="rtl">Hosseini, P. <em>Persian Music Scales</em> [Web application and computational pitch-collection dataset]. GitHub: https://github.com/PersianMusicScales/Persian-Music-Scales-App</p>
+</blockquote>
+<p align="right" dir="rtl">توجه کنید که مقادیر عددی گام‌ها در این برنامه، مدل‌های محاسباتی مشخصی هستند؛ برای توضیح کلی دربارهٔ ردیف و دستگاه‌ها، بهتر است به منابع مستقل موسیقی‌شناسی هم استناد کنید.</p>
+<h2 align="right" dir="rtl">حقوق پدیدآورنده</h2>
+<p align="right" dir="rtl">حق نشر بخش‌های اصلی پروژه متعلق به <strong>پویا حسینی</strong> است. دسترسی عمومی به فایل‌ها در گیت‌هاب، به‌خودی‌خود به معنی اجازهٔ برداشت، بازنشر، تغییر یا استفادهٔ تجاری از بخش‌های اختصاصی نیست. شرایط کامل در <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/LICENSE">مجوز اصلی پروژه</a> آمده است.</p>
+<p align="right" dir="rtl"><strong>حق نشر © ۲۰۲۴ تا ۲۰۲۶ پویا حسینی؛ همهٔ حقوق مربوط به آثار اصلی محفوظ است.</strong></p>
+<h2 align="right" dir="rtl">کدها و ابزارهای دارای مجوز جداگانه</h2>
+<p align="right" dir="rtl">برخی اجزای نرم‌افزار، از جمله بخش‌هایی از کوک‌یاب، مشمول مجوزهای شخص ثالث هستند. برای نمونه، کد منتشرشده توسط <bdi dir="ltr">Qiu Xiang</bdi> تحت مجوز <bdi dir="ltr">MIT</bdi> استفاده شده است. اطلاعات دقیق در <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/THIRD_PARTY_NOTICES.md">اطلاعیه‌های حقوقی اجزای دیگر</a> آمده است.</p>
+<p align="right" dir="rtl"><strong>مجوز بخش‌های اختصاصی پروژه، حق استفاده‌ای را که یک مجوز مستقل به کد شخص ثالث می‌دهد محدود نمی‌کند؛ و برعکس، وجود کد با مجوز <bdi dir="ltr">MIT</bdi> به معنای آزاد بودن تمام برنامه نیست.</strong></p>
+<h2 align="right" dir="rtl">درخواست مجوز و گزارش امنیتی</h2>
+<p align="right" dir="rtl">راه تماس برای درخواست اجازهٔ استفاده از بخش‌های اختصاصی در <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/LICENSE">فایل مجوز</a> درج شده است. برای گزارش آسیب‌پذیری امنیتی از <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/security/advisories/new">گزارش خصوصی در گیت‌هاب</a> استفاده کنید.</p>
+<p align="right" dir="rtl"><em>این نوشته برای توضیح عمومی است و جای متن رسمی مجوزها را نمی‌گیرد.</em></p>

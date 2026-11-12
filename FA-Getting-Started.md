@@ -1,37 +1,22 @@
-[صفحهٔ اصلی ویکی](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki) · [English](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/EN-Getting-Started) | **فارسی** · [اجرای برنامه](https://persianmusicscales.github.io/Persian-Music-Scales-App/)
-
----
-
-# راهنمای شروع کار
-
-این راهنما بر پایهٔ ساختار کنونی برنامه نوشته شده است. جای برخی دکمه‌ها در نمایشگر تلفن همراه ممکن است متفاوت باشد، ولی کاربرد آن‌ها یکسان است.
-
-## ۱. ورود و انتخاب مقیاس
-
-[برنامه را باز کنید](https://persianmusicscales.github.io/Persian-Music-Scales-App/) و از فهرست مقیاس‌ها، گزینه‌ای مانند شور یا سه‌گاه را انتخاب کنید. دایره، جایگاه‌های صوتی مدل و نام نت‌ها را نمایش می‌دهد. برای بررسی آوازهای وابسته به شور، در صورت نمایش، از دکمهٔ **آوازها (Āvāzhā)** استفاده کنید.
-
-## ۲. تغییر کوک و چرخش دایره
-
-با ابزارهای چرخش و انتقال، نت مبنای مجموعه را تغییر دهید. فاصله‌های داخلی مدل ثابت می‌مانند ولی نام و جایگاه نت‌ها نسبت به مبنای جدید تغییر می‌کند. جایگاه‌های دایره نشان‌دهندهٔ کلاس صوتی در شبکهٔ محاسباتی ۲۴ بخشی‌اند، نه انگشت‌گذاری یک ساز خاص.
-
-## ۳. بررسی نت‌ها و علائم
-
-بخش **Notes / نت‌ها** و اطلاعات مدال در صورت وجود، نقش‌هایی مانند شاهد و نت ایست را توضیح می‌دهد. پیش‌نمایش حامل موسیقی، **نت‌نویسی محاسبه‌شدهٔ** مجموعهٔ انتخابی است؛ علائم به‌دست‌آمده در همهٔ انتقال‌ها لزوماً امضای متداول تاریخی آن دستگاه نیستند.
-
-## ۴. شنیدن مقیاس
-
-دکمهٔ **Play Scale** را برای شنیدن نت‌های انتخابی فشار دهید. هنگام مقایسهٔ دو دستگاه، به نت مبنا و مقدار انتقال کوک توجه کنید. در برخی مرورگرها پخش صدا تنها پس از لمس یا کلیک کاربر فعال می‌شود.
-
-## ۵. کار با صدای واقعی
-
-در صفحهٔ اصلی، کنترل **Analyze a Track or Your Singing** را باز کنید تا ابزار میکروفن و تحلیل فایل در دسترس باشد. فقط زمانی که می‌خواهید ضبط کنید اجازهٔ دسترسی به میکروفن بدهید؛ برای بررسی یک فایل صوتی می‌توان از بخش بارگذاری استفاده کرد. جزئیات در [راهنمای تحلیل صدا](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Audio-Analysis) آمده است.
-
-## ۶. کوک‌یاب و راهنمای تصویری
-
-در [کوک‌یاب](https://persianmusicscales.github.io/Persian-Music-Scales-App/htmls/tuner.html) فرکانس و اختلاف کوک بر حسب سنت را ببینید. [راهنمای تصویری](https://persianmusicscales.github.io/Persian-Music-Scales-App/htmls/guide.html) نیز مراحل کار را نشان می‌دهد. زبان محیط برنامه فارسی، انگلیسی یا فرانسوی است.
-
-## ۷. نصب روی دستگاه
-
-در مرورگرهای پشتیبانی‌شده می‌توانید گزینهٔ **Install** یا **Add to Home Screen** را انتخاب کنید. در دسترس بودن برنامه بدون اینترنت به مرورگر و فایل‌های ذخیره‌شده در حافظهٔ موقت بستگی دارد. برای به‌روزرسانی فایل‌های آفلاین، دوباره به اینترنت وصل شوید و برنامه را باز کنید.
-
-**ادامه:** [مرجع مقیاس‌ها](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scale-Reference) · [پرسش‌های متداول](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-FAQ)
+<p dir="rtl" align="right" lang="fa"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki">صفحهٔ اصلی ویکی</a> · <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/EN-Getting-Started"><bdi dir="ltr">English</bdi></a> · <a href="https://persianmusicscales.github.io/Persian-Music-Scales-App/">اجرای برنامه</a></p>
+<hr/>
+<h1 align="right" dir="rtl">راهنمای شروع کار با برنامه</h1>
+<p align="right" dir="rtl">این راهنما برای آشنایی با امکانات اصلی «گام‌های موسیقی ایرانی» است. چینش دکمه‌ها در تلفن همراه و رایانه ممکن است کمی متفاوت باشد، اما کارکرد آن‌ها یکسان است.</p>
+<h2 align="right" dir="rtl">۱. گام یا دستگاه موردنظر را انتخاب کنید</h2>
+<p align="right" dir="rtl"><a href="https://persianmusicscales.github.io/Persian-Music-Scales-App/">صفحهٔ برنامه</a> را باز کنید و از فهرست انتخاب گام، برای نمونه «شور» یا «سه‌گاه» را برگزینید. روی دایره، جایگاه نت‌ها و فاصله‌های مدل انتخاب‌شده نمایش داده می‌شود.</p>
+<p align="right" dir="rtl">اگر می‌خواهید آوازهای وابسته به شور را بررسی کنید، بخش «آوازها» را باز کنید. ابوعطا، بیات ترک، افشاری و دشتی در این بخش قرار دارند.</p>
+<h2 align="right" dir="rtl">۲. گام را از نت دیگری بشنوید</h2>
+<p align="right" dir="rtl">با چرخاندن دایره، <strong>نت مبنای نمایش</strong> را عوض کنید. در نتیجه نام نت‌ها و جایگاه آن‌ها تغییر می‌کند، اما فاصله‌های درونی همان الگوی گام حفظ می‌شود. این کار را «انتقال گام» می‌نامیم؛ نباید آن را با مایه‌گردانی در جریان یک اجرای واقعی یکسان دانست.</p>
+<h2 align="right" dir="rtl">۳. نت‌ها و نقش آن‌ها را بررسی کنید</h2>
+<p align="right" dir="rtl">با بازکردن بخش «نت‌ها»، می‌توانید توضیحاتی دربارهٔ نت شاهد، نت ایست و نقش برخی نت‌ها در دستگاه انتخابی بخوانید. جایگاه این نت‌ها لزوماً با <strong>نت مبنای محاسباتی</strong> برنامه یکی نیست.</p>
+<p align="right" dir="rtl">در بخش نمایش نت روی خطوط حامل نیز نام و علامت نت‌ها را می‌بینید. برخی سرکلیدها و علامت‌های نشان‌داده‌شده حاصل <strong>محاسبهٔ برنامه</strong> هستند و ممکن است در نت‌نویسی رایج موسیقی ایرانی کاربرد نداشته باشند.</p>
+<h2 align="right" dir="rtl">۴. گام را پخش کنید</h2>
+<p align="right" dir="rtl">روی دکمهٔ <bdi dir="ltr">Play Scale</bdi> یا معادل فارسی آن بزنید تا نت‌های گام را بشنوید. هنگام مقایسهٔ دو گام، ابتدا مطمئن شوید نت مبنا و مقدار انتقال در هر دو یکسان است.</p>
+<h2 align="right" dir="rtl">۵. صدای خود یا سازتان را بررسی کنید</h2>
+<p align="right" dir="rtl">کنترل ترکیبی <bdi dir="ltr">Analyze a Track or Your Singing</bdi> را باز کنید. از بخش میکروفن می‌توانید آواز یا نوازندگی را ضبط کنید؛ از گزینهٔ <bdi dir="ltr">Analyze Track</bdi> نیز می‌توانید یک فایل صوتی وارد کنید. برای ضبط، ابتدا باید اجازهٔ دسترسی به میکروفن را در مرورگر تأیید کنید.</p>
+<p align="right" dir="rtl">راهنمای دقیق‌تر را در <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Audio-Analysis">ضبط و تحلیل صدا</a> بخوانید.</p>
+<h2 align="right" dir="rtl">۶. از کوک‌یاب و راهنمای تصویری کمک بگیرید</h2>
+<p align="right" dir="rtl"><a href="https://persianmusicscales.github.io/Persian-Music-Scales-App/htmls/tuner.html">کوک‌یاب</a> فرکانس نت اجراشده و اختلاف آن با کوک مرجع را نشان می‌دهد. <a href="https://persianmusicscales.github.io/Persian-Music-Scales-App/htmls/guide.html">راهنمای تصویری برنامه</a> نیز برای آشنایی با بخش‌های مختلف مفید است.</p>
+<h2 align="right" dir="rtl">۷. برنامه را روی گوشی نصب کنید</h2>
+<p align="right" dir="rtl">در مرورگرهای سازگار، از گزینهٔ نصب برنامه یا «افزودن به صفحهٔ اصلی» استفاده کنید. دسترسی آفلاین به بخش‌های مختلف، به نوع مرورگر و فایل‌هایی بستگی دارد که پیش‌تر دریافت و ذخیره شده‌اند؛ نصب برنامه به‌تنهایی تضمین‌کنندهٔ عملکرد کامل بدون اینترنت نیست.</p>
+<p align="right" dir="rtl"><strong>برای ادامه:</strong> <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scale-Reference">مرجع گام‌ها و فواصل</a> · <a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-FAQ">پرسش‌های متداول</a></p>

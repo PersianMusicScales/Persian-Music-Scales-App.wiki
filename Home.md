@@ -1,10 +1,16 @@
-# Persian Music Scales | راهنمای مقیاس‌های موسیقی ایرانی
+# Persian Music Scales
 
-**Official bilingual project Wiki · ویکی رسمی دو زبانهٔ پروژه**
+<h2 dir="rtl" align="right">گام‌های موسیقی ایرانی</h2>
 
-Created and maintained by **Pouya Hosseini** · تهیه و نگهداری: **پویا حسینی**
+**Official project Wiki**
 
-[**Open the application | ورود به برنامه**](https://persianmusicscales.github.io/Persian-Music-Scales-App/) · [**GitHub repository | مخزن گیت‌هاب**](https://github.com/PersianMusicScales/Persian-Music-Scales-App)
+<p dir="rtl" align="right" lang="fa">ویکی رسمی دوزبانهٔ پروژه</p>
+
+Created and maintained by **Pouya Hosseini**
+
+<p dir="rtl" align="right" lang="fa">طراح و نگهدارنده: <strong>پویا حسینی</strong></p>
+
+[**Open application**](https://persianmusicscales.github.io/Persian-Music-Scales-App/) · [**GitHub repository**](https://github.com/PersianMusicScales/Persian-Music-Scales-App)
 
 ---
 
@@ -24,30 +30,63 @@ Persian Music Scales is an interactive educational project for exploring Persian
 | [Frequently asked questions](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/EN-FAQ) | Common usage and troubleshooting questions |
 | [Citation and licensing](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/EN-Citation-and-Licensing) | Attribution, proprietary rights, and third-party notices |
 
-## راهنمای فارسی
-
-**مقیاس‌های موسیقی ایرانی** پروژه‌ای آموزشی و تعاملی برای نمایش مجموعه‌های صوتی موسیقی دستگاهی، بررسی فواصل ریزپرده‌ای، انتقال کوک، پخش صدا، کوک‌یابی و تحلیل تقریبی ملودی در مرورگر است. این ویکی روش استفاده از امکانات برنامه و محدودیت‌های مدل محاسباتی آن را توضیح می‌دهد.
-
-| بخش | توضیح |
-| --- | --- |
-| [معرفی پروژه](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Overview) | هدف، امکانات و دامنهٔ کاربرد |
-| [راهنمای شروع](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Getting-Started) | انتخاب دستگاه، چرخش، پخش و نمایش نت‌ها |
-| [مبانی موسیقی ایرانی](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Music-Theory) | دستگاه، آواز، ردیف، کرن، سری و نقش نت‌ها |
-| [مرجع مقیاس‌ها](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scale-Reference) | مدل‌های پیاده‌سازی‌شده و فواصل عددی |
-| [ضبط و تحلیل صدا](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Audio-Analysis) | میکروفن، بارگذاری فایل و تفسیر نتایج |
-| [روش‌شناسی علمی](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scientific-Methodology) | نمایش دایره‌ای، نت‌نویسی و محدودیت‌ها |
-| [راهنمای فنی](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Technical-Guide) | داده‌ها، مرورگر، نصب برنامه و توسعهٔ محلی |
-| [پرسش‌های متداول](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-FAQ) | راه‌حل مشکلات رایج |
-| [استناد و مجوز استفاده](https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Citation-and-Licensing) | حقوق مؤلف، ارجاع و مجوزهای شخص ثالث |
+<h2 align="right" dir="rtl">راهنمای فارسی گام‌های موسیقی ایرانی</h2>
+<p align="right" dir="rtl">«گام‌های موسیقی ایرانی» برنامه‌ای برای بررسی فواصل گام‌ها، شنیدن نت‌ها، شناخت علامت‌های کُرُن و سُری و آشنایی با ابزارهای کوک‌یابی و تحلیل صداست. در این ویکی می‌توانید راهنمای استفاده از برنامه را به زبان فارسی بخوانید و دربارهٔ محدودیت‌های مدل محاسباتی آن بیشتر بدانید.</p>
+<table dir="rtl">
+<thead>
+<tr>
+<th align="right" dir="rtl">بخش</th>
+<th align="right" dir="rtl">آنچه در این بخش می‌خوانید</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="right" dir="rtl"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Overview">معرفی برنامه</a></td>
+<td align="right" dir="rtl">امکانات، کاربردها و محدودیت‌های برنامه</td>
+</tr>
+<tr>
+<td align="right" dir="rtl"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Getting-Started">راهنمای شروع کار</a></td>
+<td align="right" dir="rtl">انتخاب گام، انتقال، پخش و نمایش نت</td>
+</tr>
+<tr>
+<td align="right" dir="rtl"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Music-Theory">مبانی موسیقی دستگاهی</a></td>
+<td align="right" dir="rtl">گام، دستگاه، آواز، ردیف، شاهد، ایست، کُرُن و سُری</td>
+</tr>
+<tr>
+<td align="right" dir="rtl"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scale-Reference">مرجع گام‌ها و فواصل</a></td>
+<td align="right" dir="rtl">عددهای مربوط به فواصل گام‌های موجود</td>
+</tr>
+<tr>
+<td align="right" dir="rtl"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Audio-Analysis">ضبط و تحلیل صدا</a></td>
+<td align="right" dir="rtl">کار با میکروفن، فایل صوتی و نتیجه‌های پیشنهادی</td>
+</tr>
+<tr>
+<td align="right" dir="rtl"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Scientific-Methodology">روش محاسبهٔ فواصل</a></td>
+<td align="right" dir="rtl">نمایش دایره‌ای، نت‌نویسی و حدود اعتبار محاسبات</td>
+</tr>
+<tr>
+<td align="right" dir="rtl"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Technical-Guide">راهنمای فنی</a></td>
+<td align="right" dir="rtl">ساختار مخزن، اجرای محلی و نصب برنامه</td>
+</tr>
+<tr>
+<td align="right" dir="rtl"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-FAQ">پرسش‌های پرتکرار</a></td>
+<td align="right" dir="rtl">پاسخ به پرسش‌ها و رفع مشکلات متداول</td>
+</tr>
+<tr>
+<td align="right" dir="rtl"><a href="https://github.com/PersianMusicScales/Persian-Music-Scales-App/wiki/FA-Citation-and-Licensing">حق نشر و شیوهٔ استناد</a></td>
+<td align="right" dir="rtl">استناد به پروژه و مجوز استفاده از کد</td>
+</tr>
+</tbody>
+</table>
+<h2 align="right" dir="rtl">نکتهٔ مهم دربارهٔ گام و دستگاه</h2>
+<p align="right" dir="rtl"><strong>گام و دستگاه یک مفهوم نیستند.</strong> برنامه الگوی فواصل نت‌ها را نمایش می‌دهد، اما برای شناخت یک دستگاه باید به گردش ملودی، گوشه‌ها، نت شاهد، ایست، فرود و کوک اجرایی نیز توجه کرد. تقسیم دایره به ۲۴ خانهٔ ۵۰ سنتی هم یک روش محاسباتی است و الزاماً کوک دقیق همهٔ اجراهای موسیقی ایرانی را بیان نمی‌کند.</p>
 
 ---
 
-### Scientific context | ملاحظات علمی
+### Scientific context
 
-**English:** The 24-position circle is an educational computational model. A pitch collection alone does not completely define a dastgāh or āvāz, and performance intonation is not universally fixed at 50-cent increments.
+The app uses a 24-position computational grid for visualization and comparison. A pitch collection does not fully determine a dastgāh or āvāz; performance intonation need not follow fixed 50-cent steps.
 
-**فارسی:** دایرهٔ ۲۴ قسمتی یک مدل محاسباتی و آموزشی است. مجموعهٔ نت‌ها به‌تنهایی معرف کامل دستگاه یا آواز نیست و اجرای موسیقی ایرانی الزاماً بر تقسیم‌های ثابت ۵۰ سنتی استوار نیست.
+**Primary references:** [Music theory](https://persianmusicscales.github.io/Persian-Music-Scales-App/reference/) · [User guide](https://persianmusicscales.github.io/Persian-Music-Scales-App/htmls/guide.html) · [Scale dataset](https://persianmusicscales.github.io/Persian-Music-Scales-App/data/persian-scales.json)
 
-**Primary reference:** [Persian Music Theory Reference](https://persianmusicscales.github.io/Persian-Music-Scales-App/reference/) · [User guide](https://persianmusicscales.github.io/Persian-Music-Scales-App/htmls/guide.html) · [Scale dataset](https://persianmusicscales.github.io/Persian-Music-Scales-App/data/persian-scales.json)
-
-**Copyright © 2024–2026 Pouya Hosseini.** Original project material remains proprietary; [license](https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/LICENSE) and [third-party notices](https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/THIRD_PARTY_NOTICES.md) apply.
+**Copyright © 2024–2026 Pouya Hosseini.** Original components are proprietary; see the [license](https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/LICENSE) and [third-party notices](https://github.com/PersianMusicScales/Persian-Music-Scales-App/blob/main/THIRD_PARTY_NOTICES.md).
